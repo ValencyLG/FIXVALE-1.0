@@ -77,4 +77,4 @@ FIXVALE is an independently developed project with AI-assisted contributions.
 
 ## Author
 
-Developed by Valency and Legacy
+Valency
