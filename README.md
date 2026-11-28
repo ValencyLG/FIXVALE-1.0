@@ -69,11 +69,9 @@ Future versions may improve analysis accuracy, repair validation, and supported 
 
 ## Development & Acknowledgements
 
-FIXVALE was originally conceptualized and initiated by its developer.
+FIXVALE is an original project developed by Valency. The project concept, architecture, requirements, and development direction were defined by the developer.
 
-The project architecture, core idea, requirements, and development direction were established by the developer. AI-assisted development tools, including **Claude by Anthropic**, were used to assist with code development, refinement, and improvements.
-
-FIXVALE is an independently developed project with AI-assisted contributions.
+AI-assisted tools, including Claude by Anthropic, were used during development to provide coding support, technical feedback, and alternative suggestions. The final implementation, feature decisions, and project scope were reviewed and managed by the developer.
 
 ## Author
 
